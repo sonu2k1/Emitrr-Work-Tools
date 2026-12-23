@@ -1,0 +1,2972 @@
+{
+  "bassam haddad": {
+    "found": true,
+    "credential": "M.D",
+    "raw_taxonomy": "Internal Medicine, Nephrology",
+    "specialty": "Nephrology & Kidney Care"
+  },
+  "naushad banani": {
+    "found": true,
+    "credential": "DPM",
+    "raw_taxonomy": "Podiatrist, Foot & Ankle Surgery",
+    "specialty": "Podiatry (Foot & Ankle)"
+  },
+  "archana bansal": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Internal Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "inga sazan": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Pediatrics",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "janice fuentes": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Psychiatry & Neurology, Neurology",
+    "specialty": "Neurology & Neurosurgery"
+  },
+  "virna granados": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Counselor, Mental Health",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "john townsend": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Family Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "meera raghunathan": {
+    "found": true,
+    "credential": "M.D",
+    "raw_taxonomy": "Pediatrics",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "micah kirscher": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Nurse Practitioner",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "gloria millare": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "General Practice",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "mukeshkumar patel": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Physical Therapy Assistant",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "monica clark": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Community Health Worker",
+    "specialty": "Community Health Worker"
+  },
+  "veronica espinoza": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Pediatrics",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "mary lockhart": {
+    "found": true,
+    "credential": "LMSW",
+    "raw_taxonomy": "Social Worker, Clinical",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "woo paek": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Pediatrics",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "yoshie lilley": {
+    "found": true,
+    "credential": "FNP-C",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "jyoti mohanty": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Internal Medicine, Interventional Cardiology",
+    "specialty": "Cardiology & Heart Care"
+  },
+  "irfan syed": {
+    "found": true,
+    "credential": "DO",
+    "raw_taxonomy": "Internal Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "janelle wilson": {
+    "found": true,
+    "credential": "PT, DPT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "georgianna richards": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Internal Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "jessica duggar": {
+    "found": true,
+    "credential": "APRN",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "kimberley townsend": {
+    "found": true,
+    "credential": "MSOTR/L CHT",
+    "raw_taxonomy": "Occupational Therapist, Hand",
+    "specialty": "Occupational Therapist, Hand"
+  },
+  "maritza irizarry": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Speech-Language Pathologist,  ",
+    "specialty": "Speech-Language Pathologist,  "
+  },
+  "arlene massaro": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Pediatrics",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "johane benyehuda": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Family Medicine, Adult Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "jack goldman": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Internal Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "richard mann": {
+    "found": true,
+    "credential": "N.D.",
+    "raw_taxonomy": "Naturopath",
+    "specialty": "Naturopath"
+  },
+  "huyen nguyen": {
+    "found": true,
+    "credential": "Pharm D",
+    "raw_taxonomy": "Pharmacist",
+    "specialty": "Pharmacist"
+  },
+  "mary kiepert": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Pediatrics",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "john marquez": {
+    "found": true,
+    "credential": "ATC",
+    "raw_taxonomy": "Specialist",
+    "specialty": "Specialist"
+  },
+  "beverly davidson": {
+    "found": true,
+    "credential": "LMSW",
+    "raw_taxonomy": "Social Worker, Clinical",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "uzoeshi anukam": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Internal Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "bert geer": {
+    "found": true,
+    "credential": "DO",
+    "raw_taxonomy": "Obstetrics & Gynecology",
+    "specialty": "Obstetrics & Gynecology (OB/GYN)"
+  },
+  "hui wang": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Internal Medicine, Hematology & Oncology",
+    "specialty": "Oncology & Hematology (Cancer Care)"
+  },
+  "calvin baize": {
+    "found": true,
+    "credential": "D.P.M.",
+    "raw_taxonomy": null,
+    "specialty": null
+  },
+  "crystal firmin": {
+    "found": true,
+    "credential": "NP-C",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "chris hill": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Case Manager/Care Coordinator",
+    "specialty": "Case Manager/Care Coordinator"
+  },
+  "judd larowe": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Internal Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "cletus onyiorah": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Pediatrics, Pediatric Emergency Medicine",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "cory kenyon": {
+    "found": true,
+    "credential": "D.C.",
+    "raw_taxonomy": "Chiropractor",
+    "specialty": "Chiropractic & Wellness"
+  },
+  "andrew lee": {
+    "found": true,
+    "credential": "DPT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "elisha clark": {
+    "found": true,
+    "credential": "NP",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "sarah curtis": {
+    "found": true,
+    "credential": "PA-C, MD",
+    "raw_taxonomy": "Student in an Organized Health Care Education/Training Program",
+    "specialty": "Student in an Organized Health Care Education/Training Program"
+  },
+  "dawnette campbell": {
+    "found": true,
+    "credential": "PMHNP-BC",
+    "raw_taxonomy": "Nurse Practitioner, Psych/Mental Health",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "tracey hooper": {
+    "found": true,
+    "credential": "NP-C",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "sherry barnett": {
+    "found": true,
+    "credential": "APN",
+    "raw_taxonomy": "Nurse Practitioner, Adult Health",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "francoise menteer": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Internal Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "hannah park": {
+    "found": true,
+    "credential": "OD",
+    "raw_taxonomy": "Optometrist",
+    "specialty": "Optometrist"
+  },
+  "harmanpreet buttar": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Family Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "thomas jones": {
+    "found": true,
+    "credential": "LCSW",
+    "raw_taxonomy": "Social Worker, Clinical",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "jennifer steinhoff": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Family Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "monica kharbanda": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Pediatrics",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "kimberly nguyen": {
+    "found": true,
+    "credential": "RRT",
+    "raw_taxonomy": "Respiratory Therapist, Registered",
+    "specialty": "Pulmonology & Sleep Medicine"
+  },
+  "christina king": {
+    "found": true,
+    "credential": "MSW, LCSW, LCAC",
+    "raw_taxonomy": "Social Worker, Clinical",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "kimberly watson": {
+    "found": true,
+    "credential": "M.A., SLP-CCC",
+    "raw_taxonomy": "Speech-Language Pathologist,  ",
+    "specialty": "Speech-Language Pathologist,  "
+  },
+  "vonnise hussey": {
+    "found": true,
+    "credential": "DNP, APRN, FNP-BC",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "liza tackett": {
+    "found": true,
+    "credential": "RD, LDN",
+    "raw_taxonomy": "Dietitian, Registered",
+    "specialty": "Dietitian, Registered"
+  },
+  "claudia carrillo": {
+    "found": true,
+    "credential": "LCSW",
+    "raw_taxonomy": "Social Worker, Clinical",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "mustafa ahmed": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Pharmacist",
+    "specialty": "Pharmacist"
+  },
+  "pamela maxwell": {
+    "found": true,
+    "credential": "PT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "tennille rau": {
+    "found": true,
+    "credential": "NP",
+    "raw_taxonomy": "Nurse Practitioner, Primary Care",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "traci church": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Licensed Practical Nurse",
+    "specialty": "Licensed Practical Nurse"
+  },
+  "shauna deschamps": {
+    "found": true,
+    "credential": "APRN",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "navneet singh": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Technician, Other",
+    "specialty": "Technician, Other"
+  },
+  "laura raykowski": {
+    "found": true,
+    "credential": "ARNP",
+    "raw_taxonomy": "Nurse Practitioner, Primary Care",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "john palsis": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Orthopaedic Surgery",
+    "specialty": "Orthopedics & Sports Medicine"
+  },
+  "philemon spencer": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Emergency Medicine",
+    "specialty": "Urgent Care & Walk-In Clinic"
+  },
+  "kim nester": {
+    "found": true,
+    "credential": "FNP",
+    "raw_taxonomy": "Nurse Practitioner",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "farzana qureshi": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Internal Medicine, Infectious Disease",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "rajvir singh": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Pharmacist",
+    "specialty": "Pharmacist"
+  },
+  "rodolfo fernandez": {
+    "found": true,
+    "credential": "CDAAC",
+    "raw_taxonomy": "Counselor, Addiction (Substance Use Disorder)",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "satish sharma": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Preventive Medicine, Occupational Medicine",
+    "specialty": "Preventive Medicine, Occupational Medicine"
+  },
+  "madeleine rose": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Behavior Technician"
+  },
+  "sarah russell": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": null,
+    "specialty": null
+  },
+  "stella sabile": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Pediatrics",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "stephen wright": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Technician, Personal Care Attendant",
+    "specialty": "Technician, Personal Care Attendant"
+  },
+  "steven bloom": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Internal Medicine, Cardiovascular Disease",
+    "specialty": "Cardiology & Heart Care"
+  },
+  "tiarra sitzer": {
+    "found": true,
+    "credential": "APRN FNP-C, FNP-BC",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "daniel scaringe": {
+    "found": true,
+    "credential": "DC",
+    "raw_taxonomy": "Chiropractor",
+    "specialty": "Chiropractic & Wellness"
+  },
+  "lucy norrell": {
+    "found": true,
+    "credential": "DNP",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "sergio walker": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Social Worker, Clinical",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "corazon manapat": {
+    "found": true,
+    "credential": "FNP",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "marc greenberg": {
+    "found": true,
+    "credential": "LCSW",
+    "raw_taxonomy": "Social Worker, Clinical",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "chad hott": {
+    "found": true,
+    "credential": "FNP-BC",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "munawar azam": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Internal Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "martin glynn": {
+    "found": true,
+    "credential": "LMHC",
+    "raw_taxonomy": "Counselor",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "theodore marty": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Internal Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "nancy naghavi": {
+    "found": true,
+    "credential": "DO",
+    "raw_taxonomy": "Family Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "harman singh": {
+    "found": true,
+    "credential": "DO",
+    "raw_taxonomy": "Family Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "ashley rivera": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Registered Nurse",
+    "specialty": "Registered Nurse"
+  },
+  "mitra hafezi": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "General Practice",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "gubbanna kumar": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Pediatrics",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "lawrence levine": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Family Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "keith rubin": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Internal Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "stephen thomas": {
+    "found": true,
+    "credential": "PT, DPT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "kevin vo": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Optometrist",
+    "specialty": "Optometrist"
+  },
+  "james galyen": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Chiropractor",
+    "specialty": "Chiropractic & Wellness"
+  },
+  "amberpet rathnam": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Pediatrics, Adolescent Medicine",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "bruce rochefort": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Obstetrics & Gynecology",
+    "specialty": "Obstetrics & Gynecology (OB/GYN)"
+  },
+  "charley roman": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Behavior Technician"
+  },
+  "natalie lindell": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Internal Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "christie kellar": {
+    "found": true,
+    "credential": "FNP-C",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "thomas roberts": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Pediatrics",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "christopher orendorff": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Family Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "rachel williams": {
+    "found": true,
+    "credential": "DPT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "jatu karpeh": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "holly elzey": {
+    "found": true,
+    "credential": "NP",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "prat itharat": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Ophthalmology",
+    "specialty": "Ophthalmology & Eye Care"
+  },
+  "karen thompson": {
+    "found": true,
+    "credential": "CMA",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Behavior Technician"
+  },
+  "charlotte taylor": {
+    "found": true,
+    "credential": "LCMHC",
+    "raw_taxonomy": "Counselor, Professional",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "lisa makrides": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Anesthesiology, Pain Medicine",
+    "specialty": "Pain Management & Spine Care"
+  },
+  "charles garten": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Family Medicine, Sports Medicine",
+    "specialty": "Orthopedics & Sports Medicine"
+  },
+  "padma mandalapu": {
+    "found": true,
+    "credential": "M.S.,M.D,F.A.A.P",
+    "raw_taxonomy": "Pediatrics",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "loretta torres": {
+    "found": true,
+    "credential": "PA",
+    "raw_taxonomy": "Physician Assistant",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "faye robertson": {
+    "found": true,
+    "credential": "FNP-C",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "rose fuchs": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Family Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "sherene bond": {
+    "found": true,
+    "credential": "DPM",
+    "raw_taxonomy": "Podiatrist, Foot & Ankle Surgery",
+    "specialty": "Podiatry (Foot & Ankle)"
+  },
+  "steven everett": {
+    "found": true,
+    "credential": "ATC",
+    "raw_taxonomy": "Specialist/Technologist, Athletic Trainer",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "michael benedict": {
+    "found": true,
+    "credential": "O.D.",
+    "raw_taxonomy": "Optometrist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "kurt linkoff": {
+    "found": true,
+    "credential": "dds",
+    "raw_taxonomy": "Dentist",
+    "specialty": "Dental & Oral Surgery"
+  },
+  "hunter rose": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Student in an Organized Health Care Education/Training Program",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "anthony passalacqua": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Technician, Other",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "param saluja": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Internal Medicine, Nephrology",
+    "specialty": "Nephrology & Kidney Care"
+  },
+  "luis carranza": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Student in an Organized Health Care Education/Training Program",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "jose vega": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Analyst",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "blair beltzer": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Family Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "harveer parmar": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Family Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "deanna lewis": {
+    "found": true,
+    "credential": "DPM",
+    "raw_taxonomy": "Podiatrist",
+    "specialty": "Podiatry (Foot & Ankle)"
+  },
+  "lindsay macdougall": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Acupuncturist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "krystal smith": {
+    "found": true,
+    "credential": "LMSW, CSW intern",
+    "raw_taxonomy": "Social Worker, Clinical",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "nick wang": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Hospitalist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "jasmin young": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Family Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "brynne gingras": {
+    "found": true,
+    "credential": "D.C.",
+    "raw_taxonomy": "Chiropractor",
+    "specialty": "Chiropractic & Wellness"
+  },
+  "jackie jimenez": {
+    "found": true,
+    "credential": "FNP-C",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "megan barnes": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Nurse Anesthetist, Certified Registered",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "robert s. kaufmann": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Obstetrics & Gynecology, Reproductive Endocrinology",
+    "specialty": "Obstetrics & Gynecology (OB/GYN)"
+  },
+  "lauren york": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Student in an Organized Health Care Education/Training Program",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "candace wooten": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Family Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "chad jones": {
+    "found": true,
+    "credential": "M.S.",
+    "raw_taxonomy": "Counselor, Mental Health",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "jessica west": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Counselor, Mental Health",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "brittany braman": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Technician, Personal Care Attendant",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "lisa braunwell": {
+    "found": true,
+    "credential": "A.P.N., R.N.",
+    "raw_taxonomy": "Nurse Practitioner, Pediatrics",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "nicole haley": {
+    "found": true,
+    "credential": "MSN, APRN, CPNP-PC",
+    "raw_taxonomy": "Nurse Practitioner, Pediatrics",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "john wieglenda": {
+    "found": true,
+    "credential": "LAC",
+    "raw_taxonomy": "Counselor, Addiction (Substance Use Disorder)",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "jennifer robinson": {
+    "found": true,
+    "credential": "RD",
+    "raw_taxonomy": "Dietitian, Registered",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "frank conidi": {
+    "found": true,
+    "credential": "D.O,M.S.,P.A.",
+    "raw_taxonomy": "Neuromusculoskeletal Medicine & OMM",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "heidi walker": {
+    "found": true,
+    "credential": "RN",
+    "raw_taxonomy": "Registered Nurse",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "valerie lee": {
+    "found": true,
+    "credential": "PA-C",
+    "raw_taxonomy": "Physician Assistant",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "dr. dhara patel": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Pharmacist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "callie kennedy": {
+    "found": true,
+    "credential": "PA-C",
+    "raw_taxonomy": "Physician Assistant",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "alyson insull": {
+    "found": true,
+    "credential": "NP",
+    "raw_taxonomy": "Nurse Practitioner, Pediatrics",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "madison vinson": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Home Health",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "rohini chatterjee": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Internal Medicine, Pulmonary Disease",
+    "specialty": "Pulmonology & Sleep Medicine"
+  },
+  "david nguyen": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Pharmacist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "ashley olivo": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "michelle dean": {
+    "found": true,
+    "credential": "LPC",
+    "raw_taxonomy": "Counselor, Professional",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "jerry smith": {
+    "found": true,
+    "credential": "LMSW",
+    "raw_taxonomy": "Social Worker",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "andrea gleason": {
+    "found": true,
+    "credential": "DPT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "jessica mcgruder": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Case Manager/Care Coordinator",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "krystal bonner": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Technician, Other",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "puneet sethi": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Internal Medicine, Pulmonary Disease",
+    "specialty": "Pulmonology & Sleep Medicine"
+  },
+  "dana morton": {
+    "found": true,
+    "credential": "APRN",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "angela andrews": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Technician, Personal Care Attendant",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "emily kopek": {
+    "found": true,
+    "credential": "PA",
+    "raw_taxonomy": "Physician Assistant, Medical",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "dmitriy schwarzburg": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Radiology, Diagnostic Radiology",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "emily guy": {
+    "found": true,
+    "credential": "DC",
+    "raw_taxonomy": "Chiropractor",
+    "specialty": "Chiropractic & Wellness"
+  },
+  "alondra alvarez": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "patrick bryant": {
+    "found": true,
+    "credential": "R.D.",
+    "raw_taxonomy": "Dietitian, Registered",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "lauren williams": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "david goodman": {
+    "found": true,
+    "credential": "DPT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "rachel zipper": {
+    "found": true,
+    "credential": "MMS PA-C",
+    "raw_taxonomy": "Physician Assistant",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "rick biskit roth": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Internal Medicine, Cardiovascular Disease",
+    "specialty": "Cardiology & Heart Care"
+  },
+  "kyra rogers": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Counselor",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "crystal humphries": {
+    "found": true,
+    "credential": "FNP",
+    "raw_taxonomy": "Nurse Practitioner, Adult Health",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "monica j alger": {
+    "found": true,
+    "credential": "LPCC",
+    "raw_taxonomy": "Counselor, Professional",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "john thacker": {
+    "found": true,
+    "credential": "USAF IDMT",
+    "raw_taxonomy": "Military Health Care Provider, Independent Duty Medical Technicians",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "paul dalton": {
+    "found": true,
+    "credential": "MS, LPCC, CADC",
+    "raw_taxonomy": "Counselor, Mental Health",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "kirstin spillman": {
+    "found": true,
+    "credential": "LPCC",
+    "raw_taxonomy": "Counselor, Professional",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "lipika samal": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Internal Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "alicia salas": {
+    "found": true,
+    "credential": "FNP-C",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "nathan camden": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": null,
+    "specialty": "General Healthcare / Unspecified"
+  },
+  "alicia hoffmann": {
+    "found": true,
+    "credential": "PNP",
+    "raw_taxonomy": "Nurse Practitioner, Pediatrics",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "jayson serrano": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Counselor, Mental Health",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "david mercado": {
+    "found": true,
+    "credential": "RDN",
+    "raw_taxonomy": "Dietitian, Registered",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "thao tran": {
+    "found": true,
+    "credential": "MD,MS",
+    "raw_taxonomy": "Surgery",
+    "specialty": "Surgery (General & Vascular)"
+  },
+  "mark francis": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Internal Medicine, Rheumatology",
+    "specialty": "Rheumatology"
+  },
+  "chelsea conner": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Case Manager/Care Coordinator",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "amanda brashear": {
+    "found": true,
+    "credential": "LPCC",
+    "raw_taxonomy": "Counselor",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "carrie koontz": {
+    "found": true,
+    "credential": "LCSW",
+    "raw_taxonomy": "Social Worker, Clinical",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "keri garel": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Obstetrics & Gynecology",
+    "specialty": "Obstetrics & Gynecology (OB/GYN)"
+  },
+  "daniela howell": {
+    "found": true,
+    "credential": "NP",
+    "raw_taxonomy": "Nurse Practitioner",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "rae cuffe": {
+    "found": true,
+    "credential": "MSW, LCSW",
+    "raw_taxonomy": "Social Worker",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "angela mapes": {
+    "found": true,
+    "credential": "PA-C",
+    "raw_taxonomy": "Physician Assistant",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "tamara wiley": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Pediatrics",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "joseph heneine": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "robert sellari": {
+    "found": true,
+    "credential": "DC",
+    "raw_taxonomy": "Chiropractor",
+    "specialty": "Chiropractic & Wellness"
+  },
+  "rachael fischer": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Psychiatry & Neurology, Psychiatry",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "richa patel": {
+    "found": true,
+    "credential": "DO",
+    "raw_taxonomy": "Internal Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "dr. david lin": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Anesthesiology",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "isabelle rose": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Pharmacist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "james thompson": {
+    "found": true,
+    "credential": "LMSW",
+    "raw_taxonomy": "Social Worker, School",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "chris lapierre": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Pharmacist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "pari rezaei": {
+    "found": true,
+    "credential": "DPT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "dean burkholder": {
+    "found": true,
+    "credential": "DC",
+    "raw_taxonomy": "Chiropractor, Sports Physician",
+    "specialty": "Chiropractic & Wellness"
+  },
+  "nicole marshall": {
+    "found": true,
+    "credential": "BHT",
+    "raw_taxonomy": "Behavior Analyst",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "michael benoit": {
+    "found": true,
+    "credential": "LCSW",
+    "raw_taxonomy": "Social Worker",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "katie heath": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Psychologist, Exercise & Sports",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "chloe mahoney": {
+    "found": true,
+    "credential": "DPT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "alice choy": {
+    "found": true,
+    "credential": "O.D.",
+    "raw_taxonomy": "Optometrist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "katie davis": {
+    "found": true,
+    "credential": "LPC",
+    "raw_taxonomy": "Counselor, Professional",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "alex mcelwee": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Speech-Language Pathologist,  ",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "teresa teeter": {
+    "found": true,
+    "credential": "LMT",
+    "raw_taxonomy": "Massage Therapist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "jill follett": {
+    "found": true,
+    "credential": "P.T.",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "lana farr": {
+    "found": true,
+    "credential": "PT, DPT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "kennedy gumm": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Counselor, Mental Health",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "jessica tucker": {
+    "found": true,
+    "credential": "PTA",
+    "raw_taxonomy": "Physical Therapy Assistant",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "hoyoon chong": {
+    "found": true,
+    "credential": "L. Ac.",
+    "raw_taxonomy": "Acupuncturist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "htoo moo": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Technician, Personal Care Attendant",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "mikayla white": {
+    "found": true,
+    "credential": "MHPP",
+    "raw_taxonomy": "Case Manager/Care Coordinator",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "amanpreet singh": {
+    "found": true,
+    "credential": "DDS",
+    "raw_taxonomy": "Dentist",
+    "specialty": "Dental & Oral Surgery"
+  },
+  "kaushik jain": {
+    "found": true,
+    "credential": "DO",
+    "raw_taxonomy": "Internal Medicine, Advanced Heart Failure and Transplant Cardiology",
+    "specialty": "Cardiology & Heart Care"
+  },
+  "julie phan o.d.": {
+    "found": true,
+    "credential": "O.D.",
+    "raw_taxonomy": "Optometrist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "charlie chen": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Internal Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "roger allen": {
+    "found": true,
+    "credential": "LMHC",
+    "raw_taxonomy": "Counselor, Mental Health",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "nicholas s karter": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Otolaryngology, Otolaryngology/Facial Plastic Surgery",
+    "specialty": "Ear, Nose & Throat (ENT / Otolaryngology)"
+  },
+  "mack hawbaker": {
+    "found": true,
+    "credential": "Physical Therapist",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "evan jones": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Counselor, Mental Health",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "nikki pope": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Case Manager/Care Coordinator",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "eric wiese": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Marriage & Family Therapist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "amanda valentin": {
+    "found": true,
+    "credential": "FNP-BC",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "andrew sims": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Pediatrics, Pediatric Critical Care Medicine",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "allan brown": {
+    "found": true,
+    "credential": "R.Ph.",
+    "raw_taxonomy": "Pharmacist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "harry wong": {
+    "found": true,
+    "credential": "PA-C",
+    "raw_taxonomy": "Physician Assistant",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "shawn davis": {
+    "found": true,
+    "credential": "SA-C",
+    "raw_taxonomy": "Specialist/Technologist, Other, Surgical Assistant",
+    "specialty": "Surgery (General & Vascular)"
+  },
+  "benjamin winn": {
+    "found": true,
+    "credential": "PA-C",
+    "raw_taxonomy": "Physician Assistant",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "david palmer": {
+    "found": true,
+    "credential": "R.Ph.",
+    "raw_taxonomy": "Pharmacist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "babak zahedi": {
+    "found": true,
+    "credential": "DPT",
+    "raw_taxonomy": "Physical Therapist, Orthopedic",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "lauren watkins": {
+    "found": true,
+    "credential": "PharmD",
+    "raw_taxonomy": "Pharmacist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "emily karras": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Counselor, Mental Health",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "samuel blanco": {
+    "found": true,
+    "credential": "MSEd, BCBA",
+    "raw_taxonomy": "Behavior Analyst",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "lauren mcmillan": {
+    "found": true,
+    "credential": "P.T.",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "john vincent": {
+    "found": true,
+    "credential": "D.C.",
+    "raw_taxonomy": "Chiropractor",
+    "specialty": "Chiropractic & Wellness"
+  },
+  "james bendell": {
+    "found": true,
+    "credential": "M.D, Ph. D",
+    "raw_taxonomy": "Obstetrics & Gynecology, Reproductive Endocrinology",
+    "specialty": "Obstetrics & Gynecology (OB/GYN)"
+  },
+  "kym arter": {
+    "found": true,
+    "credential": "LMHP, CPC",
+    "raw_taxonomy": "Counselor",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "james gomez": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Case Manager/Care Coordinator",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "dr. vj periyakoil (main)": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Internal Medicine, Geriatric Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "syed tohorul hossain": {
+    "found": true,
+    "credential": "M.D. .",
+    "raw_taxonomy": "Family Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "dr. kam sachdeva": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Internal Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "nasir malik": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Internal Medicine, Pulmonary Disease",
+    "specialty": "Pulmonology & Sleep Medicine"
+  },
+  "brittania corbitt": {
+    "found": true,
+    "credential": "NP",
+    "raw_taxonomy": "Nurse Practitioner",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "joanna rivera martinez": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "russell zeiss": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "dr. benjamin greer": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": null,
+    "specialty": "General Healthcare / Unspecified"
+  },
+  "leah pinkston": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Counselor, Professional",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "will johnson": {
+    "found": true,
+    "credential": "LCSW",
+    "raw_taxonomy": "Social Worker, Clinical",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "dennis mcgrath": {
+    "found": true,
+    "credential": "D.P.M.",
+    "raw_taxonomy": "Podiatrist",
+    "specialty": "Podiatry (Foot & Ankle)"
+  },
+  "alina thomas": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Massage Therapist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "muhammad usman": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Podiatrist, Foot & Ankle Surgery",
+    "specialty": "Podiatry (Foot & Ankle)"
+  },
+  "baber ali": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Ophthalmology",
+    "specialty": "Ophthalmology & Eye Care"
+  },
+  "lori ann bloomus": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Health & Wellness Coach",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "sudhakar mannam": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": null,
+    "specialty": "General Healthcare / Unspecified"
+  },
+  "cari johnson": {
+    "found": true,
+    "credential": "FNP",
+    "raw_taxonomy": "Nurse Practitioner",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "ralph petrarca": {
+    "found": true,
+    "credential": "D.C.",
+    "raw_taxonomy": "Chiropractor, Rehabilitation",
+    "specialty": "Chiropractic & Wellness"
+  },
+  "tommy gordon": {
+    "found": true,
+    "credential": "IDC",
+    "raw_taxonomy": "Military Health Care Provider, Independent Duty Corpsman",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "jacob morrow": {
+    "found": true,
+    "credential": "DMD",
+    "raw_taxonomy": "Dentist",
+    "specialty": "Dental & Oral Surgery"
+  },
+  "leah mckinney": {
+    "found": true,
+    "credential": "LCPC-8805",
+    "raw_taxonomy": "Counselor, Mental Health",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "allison wade": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Counselor, Professional",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "briana powell": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Counselor, Mental Health",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "emily stadler": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "dr. suzzane horani": {
+    "found": true,
+    "credential": "D.D.S., M.S.",
+    "raw_taxonomy": "Dentist, Orthodontics and Dentofacial Orthopedics",
+    "specialty": "Dental & Oral Surgery"
+  },
+  "payton west": {
+    "found": true,
+    "credential": "RBT",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "roberta hamilton": {
+    "found": true,
+    "credential": "Lic. Ac.",
+    "raw_taxonomy": "Acupuncturist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "tony grech": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Internal Medicine, Hospice and Palliative Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "irene navarro": {
+    "found": true,
+    "credential": "LMFT",
+    "raw_taxonomy": "Marriage & Family Therapist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "juan carlos acosta": {
+    "found": true,
+    "credential": "LMT",
+    "raw_taxonomy": "Massage Therapist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "tyler buchanan": {
+    "found": true,
+    "credential": "FNP",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "joseph guzzo": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Internal Medicine, Interventional Cardiology",
+    "specialty": "Cardiology & Heart Care"
+  },
+  "leah chapman": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Counselor, Professional",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "ronnie holmes": {
+    "found": true,
+    "credential": "PA-C",
+    "raw_taxonomy": "Physician Assistant",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "mike murphy": {
+    "found": true,
+    "credential": "Optician ABO Certifi",
+    "raw_taxonomy": "Technician/Technologist, Optician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "sarah hennessey": {
+    "found": true,
+    "credential": "OT",
+    "raw_taxonomy": "Occupational Therapist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "luis dominguez": {
+    "found": true,
+    "credential": "P.A",
+    "raw_taxonomy": "Physician Assistant, Medical",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "isabelle rodriguez": {
+    "found": true,
+    "credential": "SLP",
+    "raw_taxonomy": "Speech-Language Pathologist,  ",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "sue gillis": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Pharmacist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "virginia yee": {
+    "found": true,
+    "credential": "Pharm D",
+    "raw_taxonomy": "Pharmacist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "maddie johnston": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Student in an Organized Health Care Education/Training Program",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "arlene soria": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "ana bautista": {
+    "found": true,
+    "credential": "DPT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "anna pracheil": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "cindy pyle": {
+    "found": true,
+    "credential": "BA, COTA/L",
+    "raw_taxonomy": "Occupational Therapist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "zaneta journey": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "bryce domingo": {
+    "found": true,
+    "credential": "PTA, LMP",
+    "raw_taxonomy": "Massage Therapist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "tena ackley": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "william moses": {
+    "found": true,
+    "credential": "PTA",
+    "raw_taxonomy": "Physical Therapy Assistant",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "maria lopez": {
+    "found": true,
+    "credential": "DPT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "rob kaplan": {
+    "found": true,
+    "credential": "md",
+    "raw_taxonomy": "Family Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "kayla thompson": {
+    "found": true,
+    "credential": "LPC",
+    "raw_taxonomy": "Clinic/Center, Mental Health (Including Community Mental Health Center)",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "andrea garcia": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "eva mccreery": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "mary michelle villanueva": {
+    "found": true,
+    "credential": "RN",
+    "raw_taxonomy": "Registered Nurse, Psych/Mental Health",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "hina tareen": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Internal Medicine, Rheumatology",
+    "specialty": "Rheumatology"
+  },
+  "catalina diaz": {
+    "found": true,
+    "credential": "LVN",
+    "raw_taxonomy": "Licensed Vocational Nurse",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "avery parker": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Counselor, Mental Health",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "margarita mendez garcia": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Assistant Behavior Analyst",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "dayanna rivera martinez": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "sarah berkey": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Surgery",
+    "specialty": "Surgery (General & Vascular)"
+  },
+  "daniel faybyshev": {
+    "found": true,
+    "credential": "PA",
+    "raw_taxonomy": "Physician Assistant",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "dmitry ostrovskiy": {
+    "found": true,
+    "credential": "RPA-C",
+    "raw_taxonomy": "Physician Assistant, Medical",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "vitaliy fatakhov": {
+    "found": true,
+    "credential": "FNP",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "boleslav kosharskyy": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Anesthesiology, Pain Medicine",
+    "specialty": "Pain Management & Spine Care"
+  },
+  "yahya shah": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Physician Assistant",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "casey dadasheva": {
+    "found": true,
+    "credential": "NP",
+    "raw_taxonomy": "Nurse Practitioner, Adult Health",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "juan rodriguez": {
+    "found": true,
+    "credential": "Licensed Massage The",
+    "raw_taxonomy": "Massage Therapist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "unaiza malik": {
+    "found": true,
+    "credential": "Physician Assistant",
+    "raw_taxonomy": "Physician Assistant",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "leonid reyfman": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Pain Medicine, Interventional Pain Medicine",
+    "specialty": "Pain Management & Spine Care"
+  },
+  "richard demaio": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Anesthesiology",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "jacob day": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Physician Assistant, Surgical",
+    "specialty": "Surgery (General & Vascular)"
+  },
+  "roee ber": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Neurological Surgery",
+    "specialty": "Surgery (General & Vascular)"
+  },
+  "matthew tucker": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Internal Medicine, Hematology & Oncology",
+    "specialty": "Oncology & Hematology (Cancer Care)"
+  },
+  "dawn ramirez": {
+    "found": true,
+    "credential": "MS, LCMHC-A, NCC",
+    "raw_taxonomy": "Counselor, Mental Health",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "amanda rosaasen md": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Family Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "sara meza": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Peer Specialist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "abby wells": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "joan thomas md": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Family Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "jennifer atwell": {
+    "found": true,
+    "credential": "Certified Provider",
+    "raw_taxonomy": "Home Health",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "divya railan": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Specialist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "stephanie bisulca": {
+    "found": true,
+    "credential": "BCBA",
+    "raw_taxonomy": "Behavior Analyst",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "sarah bryant": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Counselor",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "mike curley": {
+    "found": true,
+    "credential": "PTA",
+    "raw_taxonomy": "Physical Therapy Assistant",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "linda sperry": {
+    "found": true,
+    "credential": "PT, CMT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "job christenson": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Social Worker",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "jen nguyen": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Obstetrics & Gynecology",
+    "specialty": "Obstetrics & Gynecology (OB/GYN)"
+  },
+  "janis bell": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "jocelyn davis": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "megan parkes": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Physical Medicine & Rehabilitation",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "lia samuels": {
+    "found": true,
+    "credential": "M.S. SLP",
+    "raw_taxonomy": "Speech-Language Pathologist,  ",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "jonathan williams": {
+    "found": true,
+    "credential": "IDMT",
+    "raw_taxonomy": "Military Health Care Provider, Independent Duty Medical Technicians",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "ray chapman": {
+    "found": true,
+    "credential": "CRNA, DNP",
+    "raw_taxonomy": "Nurse Anesthetist, Certified Registered",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "anna gutierrez": {
+    "found": true,
+    "credential": "PhD, LP",
+    "raw_taxonomy": "Psychologist, Clinical",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "mary clare zak": {
+    "found": true,
+    "credential": "LMSW",
+    "raw_taxonomy": "Social Worker",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "shelley richards": {
+    "found": true,
+    "credential": "PA-C",
+    "raw_taxonomy": "Physician Assistant, Medical",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "mandi york": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Hearing Instrument Specialist",
+    "specialty": "Ear, Nose & Throat (ENT / Otolaryngology)"
+  },
+  "trisha mckinney": {
+    "found": true,
+    "credential": "TLLP",
+    "raw_taxonomy": "Psychologist, Counseling",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "alyssa simmons": {
+    "found": true,
+    "credential": "APRN",
+    "raw_taxonomy": "Nurse Practitioner, Psych/Mental Health",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "maddy mayer": {
+    "found": true,
+    "credential": "MS, SLP",
+    "raw_taxonomy": "Speech-Language Pathologist,  ",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "tammie parker": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Counselor",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "jacky martinez": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Registered Nurse, General Practice",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "victoria nugent": {
+    "found": true,
+    "credential": "NP",
+    "raw_taxonomy": "Nurse Practitioner",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "adrianne beck": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Physical Medicine & Rehabilitation",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "melissa mckenzie": {
+    "found": true,
+    "credential": "CDCA",
+    "raw_taxonomy": "Counselor, Addiction (Substance Use Disorder)",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "daniela mendez": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Case Manager/Care Coordinator",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "bailey webb": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "bayley rose": {
+    "found": true,
+    "credential": "BOC CPED",
+    "raw_taxonomy": "Pedorthist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "shelley walters": {
+    "found": true,
+    "credential": "RMA",
+    "raw_taxonomy": "Behavior Analyst",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "lizbeth castro": {
+    "found": true,
+    "credential": "NP",
+    "raw_taxonomy": "Nurse Practitioner, Acute Care",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "michael provenzano": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Counselor, Professional",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "bria clements": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Internal Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "bri dunn": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Counselor, Professional",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "melisa johnson": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Internal Medicine, Endocrinology, Diabetes & Metabolism",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "tashanna gildon": {
+    "found": true,
+    "credential": "RN",
+    "raw_taxonomy": "Registered Nurse",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "tina de la cruz": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Massage Therapist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "diana gavrilova": {
+    "found": true,
+    "credential": "PA-C",
+    "raw_taxonomy": "Physician Assistant",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "christine goodwin": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Specialist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "debra james": {
+    "found": true,
+    "credential": "OT, OTD",
+    "raw_taxonomy": "Occupational Therapist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "colleen mcleod": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Pediatrics",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "loretta lane": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Registered Nurse",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "debbie frederick": {
+    "found": true,
+    "credential": "MSN, NP, APRN-C",
+    "raw_taxonomy": "Nurse Practitioner, Acute Care",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "karin gavenda": {
+    "found": true,
+    "credential": "RN",
+    "raw_taxonomy": "Registered Nurse",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "katherine cress": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Counselor, School",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "kim armstrong": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Social Worker, Clinical",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "kimberly walker russell": {
+    "found": true,
+    "credential": "RD, LD",
+    "raw_taxonomy": "Dietitian, Registered",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "amanda hanlon": {
+    "found": true,
+    "credential": "MS, OTR/L",
+    "raw_taxonomy": "Occupational Therapist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "bonnie smith": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Community Health Worker",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "lori lefebvre": {
+    "found": true,
+    "credential": "RN",
+    "raw_taxonomy": "Registered Nurse, Community Health",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "shelley rowe": {
+    "found": true,
+    "credential": "CRNP-A",
+    "raw_taxonomy": "Nurse Practitioner, Adult Health",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "velesha lera": {
+    "found": true,
+    "credential": "DNP, FNP-BC",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "alyssa copeland": {
+    "found": true,
+    "credential": "PNP",
+    "raw_taxonomy": "Nurse Practitioner, Pediatrics",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "amanda rosario": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Registered Nurse",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "bob hunt": {
+    "found": true,
+    "credential": "LPC",
+    "raw_taxonomy": "Counselor, Professional",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "stephanie smith": {
+    "found": true,
+    "credential": "RN, CNP",
+    "raw_taxonomy": "Nurse Practitioner",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "debora stevenson": {
+    "found": true,
+    "credential": "BA",
+    "raw_taxonomy": "Case Manager/Care Coordinator",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "lissa west": {
+    "found": true,
+    "credential": "FNP",
+    "raw_taxonomy": "Registered Nurse, Pediatrics",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "mary beth darling": {
+    "found": true,
+    "credential": "L.M.",
+    "raw_taxonomy": "Midwife",
+    "specialty": "Obstetrics & Gynecology (OB/GYN)"
+  },
+  "krysten williams": {
+    "found": true,
+    "credential": "FNP-C",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "michael kan": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Nuclear Medicine",
+    "specialty": "Ear, Nose & Throat (ENT / Otolaryngology)"
+  },
+  "jamie rodriguez": {
+    "found": true,
+    "credential": "m.d.",
+    "raw_taxonomy": "Internal Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "julie mitchell": {
+    "found": true,
+    "credential": "Registered Nurse",
+    "raw_taxonomy": "Registered Nurse, School",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "jamie spillane": {
+    "found": true,
+    "credential": "DPT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "jon carpenter": {
+    "found": true,
+    "credential": "PAC",
+    "raw_taxonomy": "Physician Assistant",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "steve yi": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Anesthesiology",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "mary ann lopez": {
+    "found": true,
+    "credential": "DPT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "consuelo carranza": {
+    "found": true,
+    "credential": "LCSW",
+    "raw_taxonomy": "Social Worker, Clinical",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "elena kan": {
+    "found": true,
+    "credential": "DDS",
+    "raw_taxonomy": "Dentist, Prosthodontics",
+    "specialty": "Dental & Oral Surgery"
+  },
+  "lindsey dana": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Occupational Therapist, Physical Rehabilitation",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "veranika hlushan": {
+    "found": true,
+    "credential": "PA",
+    "raw_taxonomy": "Physician Assistant",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "holly johnson": {
+    "found": true,
+    "credential": "FNP-C",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "christine bauer": {
+    "found": true,
+    "credential": "AP, LMT, FS",
+    "raw_taxonomy": "Acupuncturist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "justin fesler": {
+    "found": true,
+    "credential": "DPT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "pamela l wager mccormick": {
+    "found": true,
+    "credential": "NP",
+    "raw_taxonomy": "Nurse Practitioner, Adult Health",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "brent d sears": {
+    "found": true,
+    "credential": "DMD",
+    "raw_taxonomy": "Dentist, General Practice",
+    "specialty": "Dental & Oral Surgery"
+  },
+  "ellen vig": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Registered Nurse, Home Health",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "lisa hawley": {
+    "found": true,
+    "credential": "FNP",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "juan silva": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Surgery",
+    "specialty": "Surgery (General & Vascular)"
+  },
+  "zamzam mohamed": {
+    "found": true,
+    "credential": "RN",
+    "raw_taxonomy": "Registered Nurse, Critical Care Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "ashleigh jarrous": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Student in an Organized Health Care Education/Training Program",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "victoria pierson": {
+    "found": true,
+    "credential": "M.S., CF-SLP",
+    "raw_taxonomy": "Speech-Language Pathologist,  ",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "peggy noel": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Internal Medicine, Geriatric Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "ilya musheyev": {
+    "found": true,
+    "credential": "FNP",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "christina reyes": {
+    "found": true,
+    "credential": "LVN",
+    "raw_taxonomy": "Licensed Vocational Nurse",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "maryan said": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "kelly wade": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Military Health Care Provider, Independent Duty Corpsman",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "paul lawrence": {
+    "found": true,
+    "credential": "DDS",
+    "raw_taxonomy": "Dentist",
+    "specialty": "Dental & Oral Surgery"
+  },
+  "amanda janiszewski": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Case Manager/Care Coordinator",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "simone sears": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "jonas kim": {
+    "found": true,
+    "credential": "Pharm D.",
+    "raw_taxonomy": "Pharmacist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "marina cervantes": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Family Medicine",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "ingrid cervantes": {
+    "found": true,
+    "credential": "SUDRC",
+    "raw_taxonomy": "Counselor, Addiction (Substance Use Disorder)",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "paul rodriguez": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "ye im": {
+    "found": true,
+    "credential": "OTD",
+    "raw_taxonomy": "Occupational Therapist, Hand",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "megan dougherty": {
+    "found": true,
+    "credential": "LCSW",
+    "raw_taxonomy": "Social Worker, Clinical",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "christine paul": {
+    "found": true,
+    "credential": "PT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "tiffany slaughter": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Community Health Worker",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "haven zimmerman": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "maria theresa aquino": {
+    "found": true,
+    "credential": "rph",
+    "raw_taxonomy": "Pharmacist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "david gordon": {
+    "found": true,
+    "credential": "PT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "nathie weidner": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Technician, Personal Care Attendant",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "maria rios": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Peer Specialist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "mckenna fralin": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "kristen donohue": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Counselor, Mental Health",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "kristen hanrahan": {
+    "found": true,
+    "credential": "DO",
+    "raw_taxonomy": "Emergency Medicine",
+    "specialty": "Urgent Care & Walk-In Clinic"
+  },
+  "liz desanto": {
+    "found": true,
+    "credential": "DPT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "mary gerbino": {
+    "found": true,
+    "credential": "RN MS SNT",
+    "raw_taxonomy": "Registered Nurse, School",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "melchor v borja pt": {
+    "found": true,
+    "credential": "PT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "daniel rosenthal": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Radiology, Diagnostic Radiology",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "junwyn agustin pt": {
+    "found": true,
+    "credential": "PT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "jennifer winzeler": {
+    "found": true,
+    "credential": "CHWC",
+    "raw_taxonomy": "Health & Wellness Coach",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "jana ferguson": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "angelica chavez": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Student in an Organized Health Care Education/Training Program",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "mike brown": {
+    "found": true,
+    "credential": "D.C.",
+    "raw_taxonomy": "Chiropractor",
+    "specialty": "Chiropractic & Wellness"
+  },
+  "nate kim": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Nurse Practitioner, Pediatrics",
+    "specialty": "Pediatrics & Adolescent Medicine"
+  },
+  "lexi diaz": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "madison hutchinson": {
+    "found": true,
+    "credential": "NP",
+    "raw_taxonomy": "Obstetrics & Gynecology",
+    "specialty": "Obstetrics & Gynecology (OB/GYN)"
+  },
+  "stephanie santiago": {
+    "found": true,
+    "credential": "LMFT, LCADC",
+    "raw_taxonomy": "Marriage & Family Therapist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "li wan": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Psychologist",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "alexander barrera": {
+    "found": true,
+    "credential": "M.D.,",
+    "raw_taxonomy": "Obstetrics & Gynecology",
+    "specialty": "Obstetrics & Gynecology (OB/GYN)"
+  },
+  "neel shah": {
+    "found": true,
+    "credential": "D.D.S.",
+    "raw_taxonomy": "Dentist, General Practice",
+    "specialty": "Dental & Oral Surgery"
+  },
+  "liz iadisernia": {
+    "found": true,
+    "credential": "DPT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "megan toahty": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "amerika horton": {
+    "found": true,
+    "credential": "FNP-BC",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "salvatore daniele": {
+    "found": true,
+    "credential": "B.S., D,C.",
+    "raw_taxonomy": "Chiropractor",
+    "specialty": "Chiropractic & Wellness"
+  },
+  "haylie tyler": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "shawna vigil": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "sierra rucker": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Non-emergency Medical Transport (VAN)",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "kathy ray": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Anesthesiology",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "hunter finney": {
+    "found": true,
+    "credential": "PT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "christal turner": {
+    "found": true,
+    "credential": "MSW, LISW",
+    "raw_taxonomy": "Social Worker, Clinical",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "robert garrison": {
+    "found": true,
+    "credential": "md",
+    "raw_taxonomy": "Specialist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "alma dimas": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "josh hasenbalg": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Social Worker",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "robbin donahue": {
+    "found": true,
+    "credential": "RPh.",
+    "raw_taxonomy": "Pharmacist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "alex porter": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "jamie mccormick": {
+    "found": true,
+    "credential": "D.C.",
+    "raw_taxonomy": "Chiropractor",
+    "specialty": "Chiropractic & Wellness"
+  },
+  "caroline turner": {
+    "found": true,
+    "credential": "FNP-C",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "pratap tummala": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Internal Medicine, Rheumatology",
+    "specialty": "Rheumatology"
+  },
+  "donna rosario, clinical supervisor": {
+    "found": true,
+    "credential": "FNP-C",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "shane savage": {
+    "found": true,
+    "credential": "B.S., M.D.",
+    "raw_taxonomy": "Psychiatry & Neurology, Child & Adolescent Psychiatry",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "melissa meyer": {
+    "found": true,
+    "credential": "FNP",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "tammy humphrey": {
+    "found": true,
+    "credential": "M.D.",
+    "raw_taxonomy": "Psychiatry & Neurology, Neurology",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "laura wood": {
+    "found": true,
+    "credential": "FNP",
+    "raw_taxonomy": "Nurse Practitioner, Family",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "emily porzondek": {
+    "found": true,
+    "credential": "PMHNP",
+    "raw_taxonomy": "Nurse Practitioner, Psych/Mental Health",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "jose perez velazquez": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Student in an Organized Health Care Education/Training Program",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "jennifer patton": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Anesthesiology",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "james sharp": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Obstetrics & Gynecology",
+    "specialty": "Obstetrics & Gynecology (OB/GYN)"
+  },
+  "william moyal": {
+    "found": true,
+    "credential": "D.C., C.C.S.P.",
+    "raw_taxonomy": "Chiropractor, Sports Physician",
+    "specialty": "Chiropractic & Wellness"
+  },
+  "lisa welch md": {
+    "found": true,
+    "credential": "OTR, CHT",
+    "raw_taxonomy": "Occupational Therapist, Hand",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "connor dougherty": {
+    "found": true,
+    "credential": "D.O.",
+    "raw_taxonomy": "Hospitalist",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "alex yeh": {
+    "found": true,
+    "credential": "DDS",
+    "raw_taxonomy": "Dentist",
+    "specialty": "Dental & Oral Surgery"
+  },
+  "doug ferguson": {
+    "found": true,
+    "credential": "CRNA",
+    "raw_taxonomy": "Nurse Anesthetist, Certified Registered",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "ashley welch": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "maria bernal": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Technician, Personal Care Attendant",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "nicole bass": {
+    "found": true,
+    "credential": "LCSW",
+    "raw_taxonomy": "Social Worker, Clinical",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "jordan squiers": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Analyst",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "mariemy rodriguez": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Counselor, Mental Health",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "avani patel": {
+    "found": true,
+    "credential": "DC",
+    "raw_taxonomy": "Chiropractor",
+    "specialty": "Chiropractic & Wellness"
+  },
+  "lloydine jacobs": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Orthopaedic Surgery",
+    "specialty": "Surgery (General & Vascular)"
+  },
+  "lindsay weinberg": {
+    "found": true,
+    "credential": "MD",
+    "raw_taxonomy": "Student in an Organized Health Care Education/Training Program",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "krista contreras": {
+    "found": true,
+    "credential": "PT, DPT",
+    "raw_taxonomy": "Physical Therapist",
+    "specialty": "Physical Therapy & Rehabilitation"
+  },
+  "monica mosley": {
+    "found": true,
+    "credential": "DDS",
+    "raw_taxonomy": "Dentist, Pediatric Dentistry",
+    "specialty": "Dental & Oral Surgery"
+  },
+  "gavan harrison": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "kaitlyn martin": {
+    "found": true,
+    "credential": "DMD",
+    "raw_taxonomy": "Dentist, Pediatric Dentistry",
+    "specialty": "Dental & Oral Surgery"
+  },
+  "jenny gregorio": {
+    "found": true,
+    "credential": "DMD, FAGD",
+    "raw_taxonomy": "Dentist",
+    "specialty": "Dental & Oral Surgery"
+  },
+  "tom amon": {
+    "found": true,
+    "credential": "D.C.",
+    "raw_taxonomy": "Chiropractor",
+    "specialty": "Chiropractic & Wellness"
+  },
+  "manish rawat": {
+    "found": true,
+    "credential": "Physician assistant",
+    "raw_taxonomy": "Physician Assistant, Medical",
+    "specialty": "Primary Care & Family Medicine"
+  },
+  "shaun hampton": {
+    "found": true,
+    "credential": "LPC",
+    "raw_taxonomy": "Counselor, Professional",
+    "specialty": "Mental & Behavioral Health"
+  },
+  "willie silva": {
+    "found": true,
+    "credential": "",
+    "raw_taxonomy": "Behavior Technician",
+    "specialty": "Primary Care & Family Medicine"
+  }
+}

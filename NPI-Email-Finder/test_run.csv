@@ -1,0 +1,58 @@
+NPI,Provider Name,Endpoint,Endpoint Type,Endpoint Description,Use,Content Type,Affiliation,Endpoint Location,Status
+1003006149,STEPHEN GAMBOA,https://careepicwest.kp.org:14430/Interconnect-prodcalgateway/wcf/epic.community.hie/xcpdrespondinggatewaysync.svc/ncalceq,SOAP URL,Carequality,Health Information Exchange (HIE),Other,Y,"2425 Geary Blvd, San Francisco, CA, 941153358, United States",Found
+1003001884,LUCILLE SAHA,,,,,,,,No Endpoint
+1003000902,JAIVANTI LOHANO,jlohano20061@bhkydirect.com,Direct Messaging Address,,,,N,"2215 Portland Ave, Louisville, KY, 402121033, United States",Found
+1003007295,OBINNA UZOWULU,,,,,,,,No Endpoint
+1003003856,CYNTHIA SANTIAGO,,,,,,,,No Endpoint
+1003007741,KRISANNA DEPPEN,kdeppen7362@direct.ohiohealth.com,Direct Messaging Address,,,,Y,"290 E Town St, Columbus, OH, 432154602, United States",Found
+1003002817,NAYVIS IGLESIAS,,,,,,,,No Endpoint
+1003009119,TROY MOHLER,,,,,,,,No Endpoint
+1003009853,GRACE DUNN,,,,,,,,No Endpoint
+1003010133,JON LEPLEY,,,,,,,,No Endpoint
+1003010307,JENNIFER STONE,,,,,,,,No Endpoint
+1003010349,WISSAM SHAYA,,,,,,,,No Endpoint
+1003010463,JENNIFER BURGART,,,,,,,,No Endpoint
+1003012410,LORELANE TINDOC,,,,,,,,No Endpoint
+1003012428,VIRAL PATEL,,,,,,,,No Endpoint
+1003013004,ASMA DAJANI,,,,,,,,No Endpoint
+1003013160,WILLIAM GRABENSTEIN,,,,,,,,No Endpoint
+1003015124,JESSICA EVERT,,,,,,,,No Endpoint
+1003006552,ALNER QUINONEZ,,,,,,,,No Endpoint
+1003001256,JENNIFER CARAGOL,,,,,,,,No Endpoint
+1003007048,SAM FEREIDOUNI,,,,,,,,No Endpoint
+1003016270,VIJAI MUTHUKRISHNAN,,,,,,,,No Endpoint
+1003013582,TREAH HAGGERTY,thaggerty3092@direct.wvuhsdirect.com,Direct Messaging Address,Direct Address,Health Information Exchange (HIE),CSV,N,"6040 University Town Centre Dr, Morgantown, WV, 265012421, United States",Found
+1003013582,TREAH HAGGERTY,thaggerty3092@direct.wvuhsdirect.com,Direct Messaging Address,Direct Address,Health Information Exchange (HIE),CSV,N,"6040 University Town Centre Dr, Morgantown, WV, 265012421, United States",Found
+1003013582,TREAH HAGGERTY,thaggerty3092@direct.wvuhsdirect.com,Direct Messaging Address,Direct Address,Health Information Exchange (HIE),CSV,N,"6040 University Town Centre Dr, Morgantown, WV, 265012421, United States",Found
+1003013582,TREAH HAGGERTY,thaggerty3092@direct.wvuhsdirect.com,Direct Messaging Address,Direct Address,Health Information Exchange (HIE),CSV,N,"6040 University Town Centre Dr, Morgantown, WV, 265012421, United States",Found
+1003015314,MICHELLE BRADLEY,,,,,,,,No Endpoint
+1003016809,ZACHARY BAUMGARDNER,,,,,,,,No Endpoint
+1003017906,LINDEN BURZELL,,,,,,,,No Endpoint
+1003020041,MARGARET GRIFA,mgrifa151706@nghs.gadirect.net,Direct Messaging Address,,,,N,"1285 Sims St, Gainesville, GA, 305013851, United States",Found
+1003022641,DANISH MAZHAR,,,,,,,,No Endpoint
+1003020504,TRICIA PUNSALAN,,,,,,,,No Endpoint
+1003022898,NUSRAT AHMED,,,,,,,,No Endpoint
+1003019043,KATHRYN GOEKE,,,,,,,,No Endpoint
+1003025347,ANJANETTE VARNADO,,,,,,,,No Endpoint
+1003023706,VAN-ANH NGUYEN,,,,,,,,No Endpoint
+1003025438,AYESHA HUSSAIN,,,,,,,,No Endpoint
+1003027939,TODD ISAACSON,,,,,,,,No Endpoint
+1003030586,PANKAJ KSHEERSAGAR,pksheersagar23052@UmassMemorial.direct-ci.com,Direct Messaging Address,,,,N,"119 Belmont St, Worcester, MA, 016052903, United States",Found
+1003030586,PANKAJ KSHEERSAGAR,pksheersagar23052@UmassMemorial.direct-ci.com,FHIR URL,,,,N,"119 Belmont St, Worcester, MA, 016052903, United States",Found
+1003030586,PANKAJ KSHEERSAGAR,https://epicproxy.et0978.epichosted.com/FHIRProxy/api/FHIR/DSTU2/,FHIR URL,,,,N,"119 Belmont St, Worcester, MA, 016052903, United States",Found
+1003030651,SALVA BILAL,,,,,,,,No Endpoint
+1003033135,JARED CARDWELL,,,,,,,,No Endpoint
+1003034281,KATRINA BARNES,katrina.barnes@mmhs.directaddress.net,Direct Messaging Address,,Direct,,N,"802 Wayne St Ste 206, Marietta, OH, 457503300, United States",Found
+1003034281,KATRINA BARNES,katrina.barnes@mmhs.directaddress.net,Direct Messaging Address,,Direct,,N,"300 E 8th St Ste 120, Marietta, OH, 457503379, United States",Found
+1003035122,HAEMI CHOI,hchoi34242@direct.luhs.org,Direct Messaging Address,,,,Y,"2160 S 1st Ave, Maywood, IL, 601533328, United States",Found
+1003034851,AMY GUST,,,,,,,,No Endpoint
+1003037037,GREGORY PARADA,gparada1042875@wm.providencedirect.org,Direct Messaging Address,,Direct,,N,"1801 NW Market St Ste 207, Seattle, WA, 981073909, United States",Found
+1003037037,GREGORY PARADA,gparada1042875@wm.providencedirect.org,Direct Messaging Address,,Direct,,N,"5300 Tallman Ave NW, Seattle, WA, 981073932, United States",Found
+1003040296,JORGE PATINO-BUELVAS,,,,,,,,No Endpoint
+1003038167,KIMBERLY GOLDEN,,,,,,,,No Endpoint
+1003036252,TESIA HALL-HILL,,,,,,,,No Endpoint
+1003040775,MELINDA STEELE,,,,,,,,No Endpoint
+1003040940,CHRISTOPHER JENTOFT,,,,,,,,No Endpoint
+1003041740,CASEY HENICH,,,,,,,,No Endpoint
+1003042805,SHIREEN MOORE,shireen.moore.1@26418.direct.athenahealth.com,Direct Messaging Address,,,,N,"363 N Belair Rd, Evans, GA, 308093096, United States",Found
+1003043027,ROBERT OBRIEN,,,,,,,,No Endpoint

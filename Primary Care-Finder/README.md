@@ -20,10 +20,12 @@ A targeted Python-based terminal scraper that extracts **Company Name** (1st Col
   - Output files are cleanly named by category and scrape run counter (e.g., `Family Medicine - 1.csv`, `Family Medicine - 2.csv`, `Pediatrics - 1.csv`, `All Primary Care - 1.csv`).
 - **Interactive Terminal Prompts**:
   1. Prompts for Primary Care category selection first (`1-6`, `7` for All, `M` for custom).
-  2. Prompts for target US location (single city/state, top 5 metros, top 20 nationwide metros, or custom list).
-  3. Prompts for maximum records target (or 'all' for unlimited).
-- **250 Records Checkpoint Prompt**:
-  - Automatically pauses every **250 records** and asks if you want to **Continue** scraping the next batch or **Stop and generate the output CSV**.
+  2. Prompts for target US location (`[3]` for Deep Multi-Hub Coverage across 20 Metros [100+ cities/suburbs for 10K+ scale], single city/state, top 5 metros, or custom list).
+  3. Prompts for maximum records target (default is 'all' for unlimited 10k+ volume).
+- **Deep Infinite Scroll & Query Variants**:
+  - Automatically deep-scrolls Google Maps (up to 25 passes) and triggers multi-query medical search variants to maximize practice extraction.
+- **Milestone Checkpoints**:
+  - Automatically pauses at milestones and asks if you want to **Continue** scraping the next batch or **Stop and generate the output CSV**.
 - **Valentin.app Geolocation**: Uses `valentin.app` to resolve exact US geocodes and calculate precise Google UULE geo-targeting parameters.
 - **Practice & Domain Filtering**: Extracts clean practice names and root official website domains (e.g. `familymedicineaustin.com`, `euphorahealth.com`), while automatically filtering out generic directories (Yelp, Healthgrades, ZocDoc, etc.).
 - **Automatic Deduplication & Safe Export**: Prevents duplicate domains and ensures safe export even on `Ctrl+C` interrupt.

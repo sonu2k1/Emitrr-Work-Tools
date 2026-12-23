@@ -18,6 +18,45 @@ PRIMARY_CARE_CATEGORIES = {
     6: "Concierge Medicine"
 }
 
+CATEGORY_SEARCH_VARIANTS = {
+    "Family Medicine": [
+        "Family Medicine clinic",
+        "Family practice doctor",
+        "Primary care clinic",
+        "Family medicine physicians"
+    ],
+    "Internal Medicine": [
+        "Internal Medicine clinic",
+        "Internist doctor practice",
+        "Adult primary care physicians",
+        "Internal medicine specialists"
+    ],
+    "Pediatrics": [
+        "Pediatric clinic",
+        "Pediatrician practice",
+        "Children's primary care doctor",
+        "Pediatric healthcare clinic"
+    ],
+    "Geriatrics": [
+        "Geriatric medicine clinic",
+        "Senior primary care doctor",
+        "Elderly health practice",
+        "Geriatric physician clinic"
+    ],
+    "Direct Primary Care": [
+        "Direct Primary Care clinic",
+        "DPC doctor practice",
+        "Direct primary care physician",
+        "Membership medicine practice"
+    ],
+    "Concierge Medicine": [
+        "Concierge medicine clinic",
+        "Concierge doctor physician",
+        "Private primary care concierge",
+        "Concierge medical practice"
+    ]
+}
+
 EXCLUDED_DOMAINS = {
     "yelp.com", "healthgrades.com", "zocdoc.com", "vitals.com", "webmd.com",
     "doximity.com", "linkedin.com", "facebook.com", "instagram.com", "twitter.com",
@@ -121,22 +160,39 @@ class PrimaryCareScraper:
                 )
                 page = context.new_page()
 
-                # Search URL with exact Valentin coordinates
-                maps_url = f"https://www.google.com/maps/search/{urllib.parse.quote(category)}/@{lat},{lng},12z"
+                # Search URL with exact Valentin coordinates and targeted primary care clinic query
+                maps_query = f"{category} clinic"
+                maps_url = f"https://www.google.com/maps/search/{urllib.parse.quote(maps_query)}/@{lat},{lng},12z"
                 page.goto(maps_url, timeout=30000)
-                page.wait_for_timeout(3500)
+                page.wait_for_timeout(3000)
 
-                # Scroll the feed to load more listings
+                # Deep scroll the feed to load all available listings (up to 25 scrolls)
                 feed = page.query_selector('div[role="feed"]')
                 if feed:
-                    for scroll_idx in range(5):
-                        page.evaluate('document.querySelector("div[role=feed]").scrollTop += 2500')
-                        page.wait_for_timeout(1200)
-                        if len(results) >= limit:
+                    prev_count = 0
+                    stagnant = 0
+                    for scroll_idx in range(25):
+                        page.evaluate('el = document.querySelector("div[role=feed]"); if(el) el.scrollTop += 3500;')
+                        page.wait_for_timeout(900)
+                        curr_places = page.query_selector_all('div[role="article"], div.Nv2PK')
+                        if len(curr_places) == prev_count:
+                            stagnant += 1
+                            if stagnant >= 3:
+                                break
+                        else:
+                            stagnant = 0
+                        prev_count = len(curr_places)
+
+                        if page.query_selector('span:has-text("You\'ve reached the end of the list")'):
+                            break
+                        if len(curr_places) >= (limit * 2):
                             break
 
                 # Extract practice cards
                 places = page.query_selector_all('div[role="article"], div.Nv2PK')
+                cards_to_inspect = []
+
+                # Pass 1: Extract all places that have direct website links (lightning fast)
                 for place in places:
                     if len(results) >= limit:
                         break
@@ -145,23 +201,10 @@ class PrimaryCareScraper:
                     raw_name = name_el.inner_text().strip() if name_el else ""
                     name = clean_practice_name(raw_name)
 
-                    # Look for website link
+                    # Direct website link in feed
                     web_el = place.query_selector('a[data-value="Website"], a[aria-label*="website" i], a.lcr4fd')
                     href = web_el.get_attribute('href') if web_el else ""
-
                     domain = clean_domain(href)
-
-                    # If website button wasn't directly in feed card, click the card to inspect details
-                    if not domain and name:
-                        try:
-                            place.click(timeout=1500)
-                            page.wait_for_timeout(1000)
-                            detail_web = page.query_selector('a[data-item-id="authority"], a[aria-label*="website" i]')
-                            if detail_web:
-                                detail_href = detail_web.get_attribute("href")
-                                domain = clean_domain(detail_href)
-                        except Exception:
-                            pass
 
                     if name and is_valid_practice_domain(domain):
                         norm_name = name.lower()
@@ -177,6 +220,36 @@ class PrimaryCareScraper:
                             results.append(item)
                             if progress_callback:
                                 progress_callback(item)
+                    elif name and not domain and len(cards_to_inspect) < 20:
+                        cards_to_inspect.append((place, name))
+
+                # Pass 2: Inspect remaining cards without direct link by clicking
+                for place, name in cards_to_inspect:
+                    if len(results) >= limit:
+                        break
+                    try:
+                        place.click(timeout=1000)
+                        page.wait_for_timeout(600)
+                        detail_web = page.query_selector('a[data-item-id="authority"], a[aria-label*="website" i]')
+                        if detail_web:
+                            detail_href = detail_web.get_attribute("href")
+                            domain = clean_domain(detail_href)
+                            if is_valid_practice_domain(domain):
+                                norm_name = name.lower()
+                                if domain not in seen_domains and norm_name not in seen_names:
+                                    seen_domains.add(domain)
+                                    seen_names.add(norm_name)
+                                    item = {
+                                        "practice_name": name,
+                                        "domain": domain,
+                                        "category": category,
+                                        "location": resolved_address
+                                    }
+                                    results.append(item)
+                                    if progress_callback:
+                                        progress_callback(item)
+                    except Exception:
+                        pass
 
                 browser.close()
         except Exception as e:
@@ -185,11 +258,10 @@ class PrimaryCareScraper:
 
         # Step 3: Secondary Resilient Engine - Localized Web Search Fallback
         if len(results) < limit:
-            search_queries = [
-                f"{category} practice {location}",
-                f"{category} clinic {location}",
-                f"{category} doctors {location}"
-            ]
+            variants = CATEGORY_SEARCH_VARIANTS.get(category, [f"{category} clinic", f"{category} doctor"])
+            search_queries = [f"{v} {location}" for v in variants]
+            search_queries.append(f"best {category} clinic {location}")
+
             for query in search_queries:
                 if len(results) >= limit:
                     break
@@ -226,7 +298,7 @@ class PrimaryCareScraper:
                                     results.append(item)
                                     if progress_callback:
                                         progress_callback(item)
-                    time.sleep(1)
+                    time.sleep(0.5)
                 except Exception:
                     pass
 

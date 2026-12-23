@@ -16,11 +16,11 @@ from rich.prompt import Prompt, Confirm
 from rich.text import Text
 from rich import box
 
-from valentin import TOP_US_METROS
+from valentin import TOP_US_METROS, TOP_20_METROS_DEEP_HUBS
 from scraper import PRIMARY_CARE_CATEGORIES, PrimaryCareScraper
 
 console = Console()
-CHECKPOINT_INTERVAL = 250
+CHECKPOINT_INTERVAL = 500
 
 def print_banner():
     banner_text = Text()
@@ -65,10 +65,11 @@ def select_locations() -> List[str]:
     console.print("\n[bold yellow]👉 Step 2: Select Target US Location(s):[/]")
     console.print("  [bold cyan][1][/] Specific City / State (e.g., Austin TX, Miami FL, Dallas TX, New York NY)")
     console.print("  [bold cyan][2][/] Top 5 US Metro Hubs (Dallas TX, Austin TX, Houston TX, Miami FL, Atlanta GA)")
-    console.print("  [bold cyan][3][/] Top 20 Major US Metro Areas (Nationwide Bulk Scrape)")
-    console.print("  [bold cyan][4][/] Custom Multiple Cities (Comma-separated)\n")
+    console.print("  [bold green][3][/] [bold]Top 20 Major US Metro Areas - DEEP MULTI-HUB COVERAGE[/] (100+ cities/suburbs for 10K+ scale)")
+    console.print("  [bold cyan][4][/] Top 20 Major US Metro Areas - Core Downtowns Only (20 cities)")
+    console.print("  [bold cyan][5][/] Custom Multiple Cities (Comma-separated)\n")
 
-    loc_choice = Prompt.ask("[bold green]Select location mode (1-4)[/]", default="1").strip()
+    loc_choice = Prompt.ask("[bold green]Select location mode (1-5)[/]", default="3").strip()
 
     if loc_choice == "1":
         city = Prompt.ask("[bold green]Enter US City and State (e.g., Austin, TX)[/]", default="Austin, TX").strip()
@@ -76,24 +77,26 @@ def select_locations() -> List[str]:
     elif loc_choice == "2":
         return ["Dallas, TX", "Austin, TX", "Houston, TX", "Miami, FL", "Atlanta, GA"]
     elif loc_choice == "3":
-        return TOP_US_METROS
+        return TOP_20_METROS_DEEP_HUBS
     elif loc_choice == "4":
+        return TOP_US_METROS
+    elif loc_choice == "5":
         cities_raw = Prompt.ask("[bold green]Enter US Cities separated by comma[/]", default="Austin TX, Dallas TX, Miami FL")
         cities = [c.strip() for c in cities_raw.split(",") if c.strip()]
         return cities if cities else ["Austin, TX"]
     else:
-        return ["Austin, TX"]
+        return TOP_20_METROS_DEEP_HUBS
 
 def select_limit() -> int:
     console.print("\n[bold yellow]👉 Step 3: Maximum Results Target:[/]")
-    limit_str = Prompt.ask("[bold green]Maximum practices per category/location (or type 'all')[/]", default="50").strip()
-    if limit_str.lower() in ["all", "unlimited", "max"]:
+    limit_str = Prompt.ask("[bold green]Maximum practices per category/location (or type 'all')[/]", default="all").strip()
+    if limit_str.lower() in ["all", "unlimited", "max", ""]:
         return 10000
     try:
         limit = int(limit_str)
         return max(1, limit)
     except ValueError:
-        return 50
+        return 10000
 
 def export_results(results: List[Dict[str, str]], categories: List[str]) -> str:
     output_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output")

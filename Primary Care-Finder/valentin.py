@@ -3,7 +3,7 @@ import base64
 import requests
 from urllib.parse import quote_plus
 
-# Popular US Metro areas for default bulk searches
+# Popular US Metro core downtown areas
 TOP_US_METROS = [
     "New York, NY",
     "Los Angeles, CA",
@@ -25,6 +25,51 @@ TOP_US_METROS = [
     "Nashville, TN",
     "Indianapolis, IN",
     "Columbus, OH"
+]
+
+# The 20 Major US Metro Areas expanded into key healthcare hubs & surrounding suburbs
+# to provide complete metropolitan coverage (yielding 10,000+ potential practice records)
+TOP_20_METROS_DEEP_HUBS = [
+    # 1. New York Metro
+    "New York, NY", "Brooklyn, NY", "Queens, NY", "Bronx, NY", "Jersey City, NJ", "White Plains, NY",
+    # 2. Los Angeles Metro
+    "Los Angeles, CA", "Long Beach, CA", "Pasadena, CA", "Anaheim, CA", "Irvine, CA", "Glendale, CA",
+    # 3. Chicago Metro
+    "Chicago, IL", "Naperville, IL", "Evanston, IL", "Schaumburg, IL", "Joliet, IL",
+    # 4. Houston Metro
+    "Houston, TX", "The Woodlands, TX", "Katy, TX", "Sugar Land, TX", "Pearland, TX",
+    # 5. Phoenix Metro
+    "Phoenix, AZ", "Scottsdale, AZ", "Mesa, AZ", "Chandler, AZ", "Gilbert, AZ",
+    # 6. Philadelphia Metro
+    "Philadelphia, PA", "Cherry Hill, NJ", "King of Prussia, PA", "Upper Darby, PA", "Wilmington, DE",
+    # 7. San Antonio Metro
+    "San Antonio, TX", "New Braunfels, TX", "Schertz, TX", "Boerne, TX",
+    # 8. San Diego Metro
+    "San Diego, CA", "Chula Vista, CA", "Carlsbad, CA", "Oceanside, CA", "La Jolla, CA",
+    # 9. Dallas-Fort Worth Metro
+    "Dallas, TX", "Fort Worth, TX", "Arlington, TX", "Plano, TX", "Irving, TX", "Frisco, TX",
+    # 10. Austin Metro
+    "Austin, TX", "Round Rock, TX", "Cedar Park, TX", "Georgetown, TX", "San Marcos, TX",
+    # 11. Miami-Fort Lauderdale Metro
+    "Miami, FL", "Fort Lauderdale, FL", "Boca Raton, FL", "Coral Gables, FL", "West Palm Beach, FL",
+    # 12. Atlanta Metro
+    "Atlanta, GA", "Alpharetta, GA", "Marietta, GA", "Sandy Springs, GA", "Roswell, GA",
+    # 13. Denver Metro
+    "Denver, CO", "Aurora, CO", "Lakewood, CO", "Boulder, CO", "Centennial, CO",
+    # 14. Seattle Metro
+    "Seattle, WA", "Bellevue, WA", "Tacoma, WA", "Redmond, WA", "Kirkland, WA",
+    # 15. Boston Metro
+    "Boston, MA", "Cambridge, MA", "Quincy, MA", "Newton, MA", "Somerville, MA",
+    # 16. Tampa Bay Metro
+    "Tampa, FL", "St. Petersburg, FL", "Clearwater, FL", "Brandon, FL", "Sarasota, FL",
+    # 17. Charlotte Metro
+    "Charlotte, NC", "Concord, NC", "Gastonia, NC", "Huntersville, NC", "Rock Hill, SC",
+    # 18. Nashville Metro
+    "Nashville, TN", "Franklin, TN", "Murfreesboro, TN", "Brentwood, TN", "Hendersonville, TN",
+    # 19. Indianapolis Metro
+    "Indianapolis, IN", "Carmel, IN", "Fishers, IN", "Noblesville, IN", "Greenwood, IN",
+    # 20. Columbus Metro
+    "Columbus, OH", "Dublin, OH", "Westerville, OH", "Grove City, OH", "Reynoldsburg, OH"
 ]
 
 def geocode_location(address: str) -> dict:
